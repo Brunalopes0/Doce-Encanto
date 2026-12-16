@@ -13,7 +13,6 @@ buscar.addEventListener("click", () => {
     function docesUrl(url) {
         const xhr = new XMLHttpRequest();
 
-        // AJUSTE AQUI: Adicionado /doces antes das variáveis para bater com o seu back-end
         if (sabor === "") {
             xhr.open("GET", `${url}/doces`);
         } else {
